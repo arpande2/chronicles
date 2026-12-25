@@ -1,6 +1,6 @@
 title: Chronicles of a College Student
-tagline: From Qatar to Illinois, with only mild confusion
-description: What college is actually like, from an international student.
+tagline: From Qatar to the University of Illinois
+description: An international student's account of college in the United States.
 url: "https://arpande2.github.io"
 baseurl: "/chronicles"
 question_form_url: ""   # paste your Google Form link between the quotes
@@ -15,10 +15,10 @@ exclude: [README.md, DESIGN.md, templates]
 
 # Teasers on the home page. One disappears once an entry has the same chapter number.
 upcoming:
-  - { chapter: 1, title: "So you got in. Now what?", teaser: "Acceptance letters, big feelings and picking one." }
-  - { chapter: 2, title: "New country, new bed", teaser: "Getting here, moving in and meeting the dorm." }
-  - { chapter: 3, title: "Dining hall diaries", teaser: "The food, honestly reviewed. Laundry may appear." }
-  - { chapter: 4, title: "Gen eds, majors and other side quests", teaser: "The academic system, translated into normal words." }
-  - { chapter: 5, title: "How bad is the homework, really?", teaser: "What I learned and where it got rough." }
-  - { chapter: 6, title: "Making friends from scratch", teaser: "Also what happens when you're not studying." }
-  - { chapter: 7, title: "Plot so far", teaser: "What I'm doing now and what comes next." }
+  - { chapter: 1, title: "Choosing a college", teaser: "The offers I had, what I compared and how I decided." }
+  - { chapter: 2, title: "Arriving and moving in", teaser: "Getting to campus and living in a dorm." }
+  - { chapter: 3, title: "Food and daily life", teaser: "Dining halls, errands and routines." }
+  - { chapter: 4, title: "How the academics work", teaser: "Majors, minors, gen eds, electives and credit." }
+  - { chapter: 5, title: "Coursework", teaser: "The workload, what I learned and where I struggled." }
+  - { chapter: 6, title: "Friends and free time", teaser: "Meeting people and life outside class." }
+  - { chapter: 7, title: "Where I am now", teaser: "What I'm working on and what I plan to do next." }

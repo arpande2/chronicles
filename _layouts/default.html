@@ -12,13 +12,13 @@
   <header>
     <div>
     <a class="name" href="{{ '/' | relative_url }}">Chronicles of a <mark>College Student</mark></a>
-    <p>{{ site.tagline }} :)</p>
+    <p>{{ site.tagline }}</p>
     </div>
-    <nav><a href="{{ '/' | relative_url }}">The story</a> <a href="{{ '/about/' | relative_url }}">Who's this guy?</a></nav>
+    <nav><a href="{{ '/' | relative_url }}">Chapters</a> <a href="{{ '/about/' | relative_url }}">About</a></nav>
   </header>
   <main>{{ content }}</main>
   <footer>
-    {% if site.question_form_url != "" %}<p><a class="button" href="{{ site.question_form_url }}">Ask me anything about college</a></p>{% endif %}
+    {% if site.question_form_url != "" %}<p><a class="button" href="{{ site.question_form_url }}">Send me a question</a></p>{% endif %}
   </footer>
 </body>
 </html>

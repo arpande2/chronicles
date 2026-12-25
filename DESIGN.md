@@ -26,7 +26,7 @@ rounded:
 ---
 
 ## Overview
-A notebook kept by one real student. Playful through colour, tilt and wording.
+A notebook kept by one real student. Playful through colour and tilt. The writing is plain and direct and treats readers as adults.
 
 ## Colors
 Cream paper with a dotted grid, dark ink, and three sticky-note colours for chapters.
@@ -44,4 +44,5 @@ Chapter cards are tilted slightly with a hard offset shadow. Unpublished chapter
 - Do let the layout do the explaining.
 - Don't add eyebrow lines, secondary labels or descriptions that aren't needed.
 - Don't invent testimonials, logos, user counts or stats.
-- Don't use emojis. Text faces like :) or :3 are fine.
+- Don't use emojis.
+- Don't write cheesy or childish copy.
