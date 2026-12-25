@@ -15,10 +15,10 @@ exclude: [README.md, DESIGN.md, templates]
 
 # Teasers on the home page. One disappears once an entry has the same chapter number.
 upcoming:
-  - { chapter: 1, title: "Choosing a college", teaser: "The offers I had, what I compared and how I decided." }
-  - { chapter: 2, title: "Arriving and moving in", teaser: "Getting to campus and living in a dorm." }
-  - { chapter: 3, title: "Food and daily life", teaser: "Dining halls, errands and routines." }
-  - { chapter: 4, title: "How the academics work", teaser: "Majors, minors, gen eds, electives and credit." }
-  - { chapter: 5, title: "Coursework", teaser: "The workload, what I learned and where I struggled." }
-  - { chapter: 6, title: "Friends and free time", teaser: "Meeting people and life outside class." }
-  - { chapter: 7, title: "Where I am now", teaser: "What I'm working on and what I plan to do next." }
+  - { chapter: 1, title: "Letters, and the Door I Chose", teaser: "Picking a college, a calm process that involved no overthinking whatsoever." }
+  - { chapter: 2, title: "A Bed in a Strange Town", teaser: "Arriving, moving in and finding out what a dorm really is." }
+  - { chapter: 3, title: "The Taste of Elsewhere", teaser: "Dining halls, errands and the quiet politics of laundry." }
+  - { chapter: 4, title: "A Map of Many Roads", teaser: "Majors, minors, gen eds and credit, translated from university into English." }
+  - { chapter: 5, title: "By the Light of the Deadline", teaser: "The coursework, what I learned and what it cost in sleep." }
+  - { chapter: 6, title: "Strangers, Then Less So", teaser: "Making friends without the head start of having known them since age six." }
+  - { chapter: 7, title: "The Road Still Unwritten", teaser: "What I'm doing now and what I claim to have planned." }

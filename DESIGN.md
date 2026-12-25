@@ -45,4 +45,4 @@ Chapter cards are tilted slightly with a hard offset shadow. Unpublished chapter
 - Don't add eyebrow lines, secondary labels or descriptions that aren't needed.
 - Don't invent testimonials, logos, user counts or stats.
 - Don't use emojis.
-- Don't write cheesy or childish copy.
+- Jokes are welcome if dry. No cheesy or childish phrasing. Chapter titles are poetic.
