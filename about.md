@@ -3,7 +3,7 @@ layout: default
 title: About
 permalink: /about/
 ---
-# Hi, I'm Advay 👋
+# Hi, I'm Advay :D
 
 I grew up in Qatar. Now I'm a sophomore studying physics at the University of Illinois Urbana-Champaign.
 

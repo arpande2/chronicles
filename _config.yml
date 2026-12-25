@@ -15,10 +15,10 @@ exclude: [README.md, templates]
 
 # Teasers on the home page. One disappears once an entry has the same chapter number.
 upcoming:
-  - { chapter: 1, emoji: "💌", title: "So you got in. Now what?", teaser: "Acceptance letters, big feelings and picking one." }
-  - { chapter: 2, emoji: "🧳", title: "New country, new bed", teaser: "Getting here, moving in and meeting the dorm." }
-  - { chapter: 3, emoji: "🍜", title: "Dining hall diaries", teaser: "The food, honestly reviewed. Laundry may appear." }
-  - { chapter: 4, emoji: "🗺️", title: "Gen eds, majors and other side quests", teaser: "The academic system, translated into normal words." }
-  - { chapter: 5, emoji: "📚", title: "How bad is the homework, really?", teaser: "What I learned and where it got rough." }
-  - { chapter: 6, emoji: "🤝", title: "Making friends from scratch", teaser: "Also what happens when you're not studying." }
-  - { chapter: 7, emoji: "🔭", title: "Plot so far", teaser: "What I'm doing now and what comes next." }
+  - { chapter: 1, title: "So you got in. Now what?", teaser: "Acceptance letters, big feelings and picking one." }
+  - { chapter: 2, title: "New country, new bed", teaser: "Getting here, moving in and meeting the dorm." }
+  - { chapter: 3, title: "Dining hall diaries", teaser: "The food, honestly reviewed. Laundry may appear." }
+  - { chapter: 4, title: "Gen eds, majors and other side quests", teaser: "The academic system, translated into normal words." }
+  - { chapter: 5, title: "How bad is the homework, really?", teaser: "What I learned and where it got rough." }
+  - { chapter: 6, title: "Making friends from scratch", teaser: "Also what happens when you're not studying." }
+  - { chapter: 7, title: "Plot so far", teaser: "What I'm doing now and what comes next." }
