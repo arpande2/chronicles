@@ -11,7 +11,7 @@ collections:
 defaults:
   - scope: { path: "", type: entries }
     values: { layout: entry }
-exclude: [README.md, templates]
+exclude: [README.md, DESIGN.md, templates]
 
 # Teasers on the home page. One disappears once an entry has the same chapter number.
 upcoming:
