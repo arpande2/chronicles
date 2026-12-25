@@ -1,0 +1,14 @@
+title: Chronicles of a College Student
+tagline: Qatar to Illinois, one semester at a time
+description: What college is actually like, from an international student.
+url: "https://arpande2.github.io"
+baseurl: "/chronicles"
+question_form_url: ""   # paste your Google Form link between the quotes
+collections:
+  entries:
+    output: true
+    permalink: /entries/:name/
+defaults:
+  - scope: { path: "", type: entries }
+    values: { layout: entry }
+exclude: [README.md, templates]

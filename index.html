@@ -1,0 +1,13 @@
+---
+layout: default
+---
+{% assign list = site.entries | sort: "chapter" %}
+{% for e in list %}
+<section>
+  <p class="meta">Chapter {{ e.chapter }}</p>
+  <h2><a href="{{ e.url | relative_url }}">{{ e.title }}</a></h2>
+  <p>{{ e.summary }}</p>
+</section>
+{% else %}
+<p>The first entry is on its way.</p>
+{% endfor %}
