@@ -1,13 +1,22 @@
 ---
 layout: default
 ---
+<p class="intro">Got an acceptance letter? Still waiting on one? Just curious what people actually <em>do</em> all day in college? Pull up a chair.</p>
 {% assign list = site.entries | sort: "chapter" %}
 {% for e in list %}
-<section>
-  <p class="meta">Chapter {{ e.chapter }}</p>
-  <h2><a href="{{ e.url | relative_url }}">{{ e.title }}</a></h2>
+<a class="card" href="{{ e.url | relative_url }}">
+  <span class="tag">Chapter {{ e.chapter }}</span>
+  <h2>{{ e.title }}</h2>
   <p>{{ e.summary }}</p>
-</section>
-{% else %}
-<p>The first entry is on its way.</p>
+</a>
+{% endfor %}
+{% for u in site.upcoming %}
+{% assign done = site.entries | where: "chapter", u.chapter %}
+{% if done.size == 0 %}
+<div class="card soon">
+  <span class="tag">Chapter {{ u.chapter }} · brewing ☕</span>
+  <h2>{{ u.emoji }} {{ u.title }}</h2>
+  <p>{{ u.teaser }}</p>
+</div>
+{% endif %}
 {% endfor %}

@@ -3,10 +3,10 @@ layout: default
 title: About
 permalink: /about/
 ---
-# About
+# Hi, I'm Advay 👋
 
-I'm Advay. I grew up in Qatar and I'm now a sophomore studying physics at the University of Illinois Urbana-Champaign.
+I grew up in Qatar. Now I'm a sophomore studying physics at the University of Illinois Urbana-Champaign.
 
-This is a record of what college has actually been like for me: choosing where to go, moving in, classes, food, friends and whatever comes next. It's written for high school students, especially those thinking about studying abroad.
+This is the guide made of real stories: choosing a college, moving in, classes, food, friends and whatever plot twist comes next. It's for high school students, especially anyone thinking about studying far from home.
 
-These are my own experiences. Rules and dorms differ between colleges and change over time, so check anything important with the school itself.
+**The fine print, but friendly:** these are *my* experiences. Every college is different and rules change, so check the important stuff with the school itself.

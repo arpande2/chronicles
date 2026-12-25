@@ -5,15 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ site.description }}">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Caveat:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 <body>
   <header>
-    <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-    <p>{{ site.tagline }}</p>
-    <nav><a href="{{ '/' | relative_url }}">Entries</a> <a href="{{ '/about/' | relative_url }}">About</a></nav>
+    <p class="hand">notes from a physics student who is figuring it out</p>
+    <a class="name" href="{{ '/' | relative_url }}">Chronicles of a <mark>College Student</mark></a>
+    <p>{{ site.tagline }} ✈️</p>
+    <nav><a href="{{ '/' | relative_url }}">The story</a> <a href="{{ '/about/' | relative_url }}">Who's this guy?</a></nav>
   </header>
   <main>{{ content }}</main>
-  {% if site.question_form_url != "" %}<footer><a href="{{ site.question_form_url }}">Ask me a question about college</a></footer>{% endif %}
+  <footer>
+    {% if site.question_form_url != "" %}<p><a class="button" href="{{ site.question_form_url }}">Ask me anything about college</a></p>{% endif %}
+    <p class="hand">no question is too small. yes, even the laundry one.</p>
+  </footer>
 </body>
 </html>
