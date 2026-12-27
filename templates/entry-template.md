@@ -5,14 +5,10 @@ written: 2026-12-25
 summary: One or two sentences that show on the home page.
 ---
 
-## What I expected
+## Before
 
-Where did you get in? What did you think would decide it?
+What did you expect going in?
 
 ## What happened
 
-What were you torn between? Who did you talk to? What settled it?
-
-## What I would tell you
-
-One or two things a reader with their own acceptance letters can use.
+The scenes, in the order they happened.
